@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Factorial</title>
+        <style>
+            table{
+                border-collapse: collapse;
+                border: 2px dotted blue;
+            }
+            td{
+                padding: 10px;
+                border: 2px dotted blue;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Factorial</h2>
+        <table border="1">
+            <tr>
+                <td>Number</td>
+                <td>Factorial</td>
+            </tr>
+            <script>
+                let fact = 1;
+                for(let i=1; i<=5; i++){
+                    fact=fact*i;
+                    document.write(
+                        "<tr><td>"+i+
+                        "</td><td> "+fact+
+                        "</td></tr>"
+                    );
+                }
+            </script>
+        </table>
+        <script>
+            for(let i=1; i<=5;i++){
+                var pattern="";
+                for(let j=1; j<=i; j++){
+                    if((i+j) % 2 == 0){
+                        pattern+="1"
+                    }
+                    else{
+                        pattern+="0"
+                    }
+                }
+                document.write(pattern + "</br>");
+            }
+        </script>
+        <br>
+
+    </body>
+</html>

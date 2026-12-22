@@ -1,0 +1,29 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="/sample.js"></script>
+  </head>
+  <body>
+    <button id="el">Click me</button>
+    <script>
+        let btn = document.getElementById('el');
+        btn.addEventListener('click', (e) => {
+            btn.textContent="hdaifah"
+            console.log("clicked")
+        })
+        btn.addEventListener('mouseover', (e) => {
+            btn.textContent="clickme"
+            console.log("hover")
+        })
+        btn.addEventListener('mouseout', (e) => {
+            btn.textContent="mouse poyi"
+            console.log("mouse gone")
+        })
+        document.addEventListener('keydown',(e) => {
+            console.log(e.key)
+        })
+    </script>
+  </body>
+</html>
