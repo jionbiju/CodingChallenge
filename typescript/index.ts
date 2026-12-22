@@ -52,3 +52,21 @@
 //     },
 
 // }
+
+
+//Union or Optional
+//For example the age property is need to be number and sometimes it needed as string,so we can use union('|') operator.
+// type Details = {
+//     name: string,
+//     age: number | string,
+//     getName?:() => void//? symbol make this property optional so in object if it does not have this property it does not matter it works.
+// }
+//so here age can be number or string , there will be no error shown.
+
+// let student:Details = {
+//     name:"Alice",
+//     age:"20",
+
+// }
+//Without explicitly giving the type it also works, but this is the recommanded way
+// let skills: (number|string)[] = [1,2,3,"1","HTML","CSS"];
