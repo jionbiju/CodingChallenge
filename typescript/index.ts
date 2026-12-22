@@ -1,0 +1,14 @@
+//Infer types (implicit type)
+let username = "jion";
+username = 10;
+let age =22;
+age="abcd";
+
+//Defining Tyes (Explicit types)
+
+let username:string = "Jion";
+let age: number = 10_000;
+let isAlive:boolean = true;
+let skills: string[] = ["TS","CSS","HTML"]; 
+let count: number[] = [1,2,3,4,5];
+
