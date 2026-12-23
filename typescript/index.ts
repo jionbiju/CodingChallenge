@@ -70,3 +70,31 @@
 // }
 //Without explicitly giving the type it also works, but this is the recommanded way
 // let skills: (number|string)[] = [1,2,3,"1","HTML","CSS"];
+
+
+//Functions
+// type Details = {
+//     name: string,
+//     age: number | string,
+// }
+// let student:Details = {
+//     name:"Alice",
+//     age:"20",
+// }
+//passing object in the function and in fun we can mention the return type
+// function getUsername(studentDetails:Details): string{
+//     console.log(student.name);
+//     return student.name;
+// }
+// const newName = getUsername(student);
+
+
+//Named Types
+//here we create ourown type so we would not make spelling mistake,the allowed values are suggested
+// type StatusType = "pending"|"completed"|"failed";
+// let currentStatus:StatusType;
+// //from API
+// const response = "pending";
+// if (response === "pending"){
+//     currentStatus="completed";
+// }
