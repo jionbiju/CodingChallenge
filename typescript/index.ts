@@ -4,6 +4,8 @@
 // let age =22;
 // age="abcd";
 
+
+
 //Defining Tyes (Explicit types) 
 // let username:string = "Jion";
 // let age: number = 10_000;
@@ -15,6 +17,9 @@
 //     age:33
 // }
 // userDetails.age=22
+
+
+
 
 //Interface
 // interface Details {
@@ -38,6 +43,8 @@
 //     },
 // }
 
+
+
 // //Type
 // type Details = {
 //     name:string;
@@ -52,6 +59,8 @@
 //     },
 
 // }
+
+
 
 
 //Union or Optional
@@ -72,6 +81,8 @@
 // let skills: (number|string)[] = [1,2,3,"1","HTML","CSS"];
 
 
+
+
 //Functions
 // type Details = {
 //     name: string,
@@ -89,6 +100,8 @@
 // const newName = getUsername(student);
 
 
+
+
 //Named Types
 //here we create ourown type so we would not make spelling mistake,the allowed values are suggested
 // type StatusType = "pending"|"completed"|"failed";
@@ -98,3 +111,31 @@
 // if (response === "pending"){
 //     currentStatus="completed";
 // }
+
+
+
+
+//Function overloading
+//The type string | number means "could be either". TypeScript can't prove that
+// num1 and num2 are the same kind at the point of the +, 
+// so it has to allow for mixed cases like string + number and number + string.
+//  It rejects the code because + means two different things (addition vs concatenation) and 
+// it can't tell which you intend.
+//so simply return num1+num2 causes error to solve that we need to do like below.
+// function add(num1: string | number, num2: string | number):string | number {
+//     if(typeof num1 === "number" && typeof num2 === "number"){
+//         return num1+num2;
+//     }
+//     return String(num1)+String(num2);
+// }
+
+//The above kind of solution is little messy to overcome that we can use 'any'type like in below
+//Here we need to specify the type in 'any' by function overloading
+// function add(num1: string, num2:string): string
+// function add(num1: number, num2:number): number
+// function add(num1:any, num2:any): any{
+//     return num1 + num2;
+// }
+
+// add(3, 4);
+// add("4","2");
