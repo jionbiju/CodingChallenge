@@ -139,3 +139,40 @@
 
 // add(3, 4);
 // add("4","2");
+
+
+
+
+//Generics
+/*This is more advanced solution than function overloading
+it is represented by <> in the code*/
+// function getAge<T>(age:T): T{
+//     return age;
+// }
+/*When we use <> it automatically detect the para type and perform the operation
+but if we want to specify the type overselfs the we can do it it fun call using <>*/
+// getAge<number>(22);//type specified
+// getAge("22");//type automatically detected
+
+// type UserDetails = {
+//     name:string,
+//     salary:number
+// }
+// type AdminDetails = {
+//     username:string,
+//     age:string
+// }
+
+// const userDetails:UserDetails = {
+//     name:"JB",
+//     salary:80000,
+// }
+// const adminDetails:AdminDetails = {
+//     username:"admin",
+//     age:"22"
+// }
+// function getDetails<T>(details:T): T{
+//     return details;
+// }
+// const userValue = getDetails<UserDetails>(userDetails);
+// const adminValue = getDetails<AdminDetails>(adminDetails);
