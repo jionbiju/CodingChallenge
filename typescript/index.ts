@@ -176,3 +176,18 @@ but if we want to specify the type overselfs the we can do it it fun call using 
 // }
 // const userValue = getDetails<UserDetails>(userDetails);
 // const adminValue = getDetails<AdminDetails>(adminDetails);
+
+
+//Enums
+// type StatusType = "pending"|"completed"|"failed";
+//In some cases the status value can be numbers so we can use enum
+// enum StatusType {
+//     PENDING,//status==0, here we can also use string like 'pending' instead of number
+//     COMPLETED,//status==1
+//     FAILED//status==2
+// }
+// function getStatus(oderId:string, status:StatusType){
+//     console.log(oderId,"==",status)
+// }
+// getStatus("123",StatusType.COMPLETED);
+
