@@ -215,3 +215,7 @@ function logMessage(message:string): void{
     console.log(message);
 }
 
+//null
+//it is used when the initally the variable value is not known
+let names :string | null = null;
+ 
