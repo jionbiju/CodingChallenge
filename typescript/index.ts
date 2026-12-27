@@ -191,3 +191,27 @@ but if we want to specify the type overselfs the we can do it it fun call using 
 // }
 // getStatus("123",StatusType.COMPLETED);
 
+
+//any/unknown
+
+let userName: any = 33;
+userName.length;//any is not a good method because here the .length does not show any error even if the data is number
+
+//when data being fetched from the API is unknown
+let namesss: unknown = "";
+//here when do any operation we do not get any suggestion because of the unknown
+const newVal = namesss as string;
+newVal.length;//now all the string operations are suggested after converting to string
+
+
+//never 
+//we are throwing an error nothing is return so we can use never
+function throwError(message: string) :never{
+    throw new Error(message);
+}
+//void
+//void are used usually when nothing is return
+function logMessage(message:string): void{
+    console.log(message);
+}
+
