@@ -1,10 +1,8 @@
-import React from 'react';
+import Header from './components/Header';
 
 const App = () => {
   return (
-    <div className='bg-gray-500 '>
-      <h1 className='text-4xl font-bold underline'>Hello</h1>
-    </div>
+    <Header/>
   )
 }
 
