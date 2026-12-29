@@ -1,6 +1,6 @@
 const Header = () => {
   return (
-    <div className='flex justify-center items-center text-4xl h-screen'>
+    <div className='flex justify-center items-center text-4xl mt-28'>
       <h1 className='text-amber-50 font-bold'>My ToDo App</h1>
     </div>
   )
