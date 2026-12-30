@@ -1,8 +1,12 @@
 import Header from './components/Header';
+import ToDoInput from './components/ToDoInput';
 
 const App = () => {
   return (
-    <Header/>
+    <div>
+      <Header/>
+      <ToDoInput/>
+    </div>
   )
 }
 
