@@ -1,18 +1,23 @@
 import React, { useState } from "react";
 import deleteIcon from "../assets/delete.svg";
 
+type Items = {
+    task:string,
+    id:string
+}
+
 const ToDoInput = () => {
-    const [items,setItems] = useState<string[]>([]);
+    const [items,setItems] = useState<Items[]>([{}]);
     const [value,setValue] = useState<string>("");
 
     const handleSubmit = (event: React.FormEvent) => {
         event.preventDefault();
-        setItems((prev) => [...prev,value]);
+        setItems((prev) => [...prev,{task:value, id:Date.now().toString()}]);
         setValue("");
     }
     
-    const handleDelete = (deleteVal: string) => {
-        setItems((oldVal) => oldVal.filter((value) => value !== deleteVal));
+    const handleDelete = (id: string) => {
+        setItems((oldVal) => oldVal.filter((value) => value.id !== id));
     }
 
   return (
@@ -29,10 +34,10 @@ const ToDoInput = () => {
         </form>
 
         <div className="bg-amber-200  w-2xl rounded-xl mt-10  p-4 min-h-52 max-h-80 overflow-y-auto">
-            {items.map((data,index) => (
-                <div key={index} className="flex flex-row items-center gap-2 border justify-between rounded-3xl p-4 h-14 mt-2">
-                <p className="text-black break-all" >{data}</p>
-                <button onClick={() => handleDelete(data)}>
+            {items.map((data) => (
+                <div key={data.id} className="flex flex-row items-center gap-2 border justify-between rounded-3xl p-4 h-14 mt-2">
+                <p className="text-black break-all" >{data.task}</p>
+                <button onClick={() => handleDelete(data.id)}>
                     <img className="w-6 h-6 hover:cursor-pointer" src={deleteIcon} alt="image could not able to fetch" />
                 </button>
             </div>
