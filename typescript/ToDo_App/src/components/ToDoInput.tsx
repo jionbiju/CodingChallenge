@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import deleteIcon from "../assets/delete.svg";
+import TaskList from "./TaskList";
 
 type Items = {
     task:string,
@@ -7,7 +8,7 @@ type Items = {
 }
 
 const ToDoInput = () => {
-    const [items,setItems] = useState<Items[]>([{}]);
+    const [items,setItems] = useState<Items[]>([]);
     const [value,setValue] = useState<string>("");
 
     const handleSubmit = (event: React.FormEvent) => {
@@ -33,17 +34,8 @@ const ToDoInput = () => {
         <button className="w-24 bg-amber-50 p-2 rounded-xl hover:cursor-pointer" type="submit">Add</button>
         </form>
 
-        <div className="bg-amber-200  w-2xl rounded-xl mt-10  p-4 min-h-52 max-h-80 overflow-y-auto">
-            {items.map((data) => (
-                <div key={data.id} className="flex flex-row items-center gap-2 border justify-between rounded-3xl p-4 h-14 mt-2">
-                <p className="text-black break-all" >{data.task}</p>
-                <button onClick={() => handleDelete(data.id)}>
-                    <img className="w-6 h-6 hover:cursor-pointer" src={deleteIcon} alt="image could not able to fetch" />
-                </button>
-            </div>
-            ))}
-            
-        </div>
+        <TaskList items={items} 
+        handleDelete={handleDelete}/>
     </div>
   );
 };
